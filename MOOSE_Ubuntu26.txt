@@ -52,6 +52,16 @@ cd scripts/
 export MOOSE_JOBS=2 METHODS=opt
 ./update_and_rebuild_petsc.sh
 
+# optional packages
+./update_and_rebuild_libtorch.sh
+./update_and_rebuild_neml2.sh
+
+cd ~/projects/moose
+./configure --with-neml2=$HOME/projects/moose/framework/contrib/neml2/installed/moose --with-libtorch=$HOME/projects/moose/framework/contrib/pytorch/installed
+
+cd scripts
+
+# libmesh
 sudo apt install libtirpc-dev
 ./update_and_rebuild_libmesh.sh
 
