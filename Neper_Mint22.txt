@@ -1,0 +1,23 @@
+# Nicolò Grilli
+# Università di Bristol
+# 14 Agosto 2026
+
+# Install Neper Polycrystal Generator on Linux Mint 22.3
+
+# check compiler
+g++ --version
+# g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+sudo apt install libgsl-dev
+
+cd projects/
+git clone https://github.com/neperfepx/neper
+
+cd neper/src/
+mkdir build
+cd build
+cmake ..
+
+make -j 4
+
+sudo make install
