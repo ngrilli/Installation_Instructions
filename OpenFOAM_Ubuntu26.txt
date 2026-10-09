@@ -1,6 +1,8 @@
 # after MOOSE_Ubuntu.txt 
 # and Paraview_Ubuntu26.txt
 
+sudo apt install libfftw3-dev
+
 wget https://dl.openfoam.com/source/v2506/OpenFOAM-v2506.tgz
 wget https://dl.openfoam.com/source/v2506/ThirdParty-v2506.tgz
 
