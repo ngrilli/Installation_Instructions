@@ -8,6 +8,7 @@
 module load openmpi/5.0.3-et6p
 module load gcc/12.3.0-sknc
 module load languages/python/3.14.3
+module load git/2.45.1-pqk5
 
 export CC=mpicc
 export CXX=mpicxx
@@ -36,12 +37,15 @@ cd ~/projects/moose/scripts
 export MOOSE_JOBS=2 METHODS=opt
 ./update_and_rebuild_petsc.sh --download-zlib
 ./update_and_rebuild_libmesh.sh --disable-xdr-required
+./update_and_rebuild_conduit.sh
 ./update_and_rebuild_wasp.sh
 
 pip install --user pyyaml
 pip install --user jinja2
 pip install --user packaging
 pip install --user pandas
+
+./update_and_rebuild_mfem.sh -DMFEM_USE_MPI=YES -DMFEM_USE_NETCDF=NO
 
 cd ~/projects/moose/test
 make
