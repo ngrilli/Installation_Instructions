@@ -1,7 +1,15 @@
-# after MOOSE_Ubuntu.txt 
-# and Paraview_Ubuntu26.txt
+# on fresh Ubuntu 26 install
 
-sudo apt install libfftw3-dev
+cd projects
+
+sudo apt-get update
+sudo apt-get install build-essential autoconf autotools-dev cmake gawk gnuplot
+sudo apt-get install flex libfl-dev libreadline-dev zlib1g-dev openmpi-bin libopenmpi-dev mpi-default-bin mpi-default-dev
+sudo apt-get install libgmp-dev libmpfr-dev libmpc-dev
+
+sudo apt-get install libboost-dev
+
+sudo apt-get install libfftw3-dev libscotch-dev libptscotch-dev libboost-system-dev libboost-thread-dev libcgal-dev
 
 wget https://dl.openfoam.com/source/v2506/OpenFOAM-v2506.tgz
 wget https://dl.openfoam.com/source/v2506/ThirdParty-v2506.tgz
@@ -19,7 +27,6 @@ cd ~/projects/OpenFOAM-v2506/
 cd ~/projects
 git clone https://github.com/laserbeamfoam/LaserbeamFoam
 cd LaserbeamFoam
+git checkout compressible_reformulation
 ./Allwmake -q -j
-
-
 
