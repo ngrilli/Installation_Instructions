@@ -72,13 +72,6 @@ sudo apt install python3-packaging
 sudo apt install python3-numpy
 sudo apt install python3-pandas
 
-# objects to remove from phase field module 
-# as not compatible with gcc 15.2.0
-# VanDerWaalsFreeEnergy
-# SwitchingFunction3PhaseMaterial
-# LinearizedInterfaceFunction
-# EBCoupledVarTest
-
 cd ~/projects/moose/test/
 make
 
